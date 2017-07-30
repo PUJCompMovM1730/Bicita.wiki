@@ -26,7 +26,7 @@ I'm a 9th semester Systems Engineering student. My main interests are Computer G
 - PHP
 - C
 
-### Other languages essential for development
+#### Other languages
 - HTML
 - CSS
 - SQL
