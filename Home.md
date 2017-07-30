@@ -17,9 +17,19 @@ I'm a 9th semester Systems Engineering student. I have interest in Computer Grap
 - SQL
 
 ### Juan Espinosa Torres ([Guaseth](https://github.com/Guaseth))
-
+I'm a 9th semester Systems Engineering student. My main interests are Computer Graphics, Game Development and Software Architecture. I enjoy programming, video games, graphic design, playing the bass, hanging out with my friends and learning new things.
 #### Programming languages
+- C++
+- Javascript
+- Java
+- C#
+- PHP
+- C
 
+### Other languages essential for development
+- HTML
+- CSS
+- SQL
 ### Henry Salazar Serrano ([salser](https://github.com/salser))
 
 #### Programming languages
