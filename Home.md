@@ -54,5 +54,17 @@ I'm a 9th semester Systems Engineering student. My main interests are Computer G
 - C
 
 ### Stephanie Dominguez Andrade ([stephaniedominguez](https://github.com/stephaniedominguez))
+I'm a 9th semester Systems Engineering student. My main interests are the software development, computer networks, database management, computer graphics. I enjoy programming contests, cooking and Taekwondo.
 
 #### Programming languages
+- C++
+- Java
+- PHP
+- SQL
+- C
+- Phyton
+- Javascript
+
+#### Other languages
+- HTML
+- CSS
