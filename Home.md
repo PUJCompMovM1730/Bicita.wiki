@@ -31,8 +31,18 @@ I'm a 9th semester Systems Engineering student. My main interests are Computer G
 - CSS
 - SQL
 ### Henry Salazar Serrano ([salser](https://github.com/salser))
+I'm a 9th semester Systems Engineering student. My main interests are the software development, Software architecture, web development and computer networks. I enjoy a lot programming in web tools, also enjoy programming, video games, solving all Rubik´s cubes puzzles, cooking and travelling around the world.
 
 #### Programming languages
+- C++
+- Javascript, HTML, CSS, SCSS
+- Twig and Blade for render HTML
+- Java
+- Python
+- PHP (Laravel, Symfony & pure php)
+- C
+- SQL, MYSQL
+
 
 ### Jose Quintero Gómez ([jquinterog](https://github.com/jquinterog))
 I'm a 9th semester Systems Engineering student. My main interests are Computer Graphics and computer networks. I enjoy programming, video games, playing the guitar, solving Rubik's cubes and watching documentary films.
