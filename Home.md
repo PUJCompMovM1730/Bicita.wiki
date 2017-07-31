@@ -35,8 +35,13 @@ I'm a 9th semester Systems Engineering student. My main interests are Computer G
 #### Programming languages
 
 ### Jose Quintero Gómez ([jquinterog](https://github.com/jquinterog))
-
+I'm a 9th semester Systems Engineering student. My main interests are Computer Graphics and computer networks. I enjoy programming, video games, playing the guitar, solving Rubik's cubes and watching documentary films.
 #### Programming languages
+- C++
+- Java
+- Javascript
+- PHP
+- C
 
 ### Stephanie Dominguez Andrade ([stephaniedominguez](https://github.com/stephaniedominguez))
 
