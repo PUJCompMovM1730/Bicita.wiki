@@ -1,4 +1,5 @@
-# Use case diagram
+# [Class diagram](https://raw.githubusercontent.com/PUJCompMovM1730/Bicita/master/Diagramas/DiagramaClases.png)
 ![Use case diagram](https://raw.githubusercontent.com/PUJCompMovM1730/Bicita/master/Diagramas/DiagramaCasosUso.png)
-# Class diagram
+# [Class diagram](https://raw.githubusercontent.com/PUJCompMovM1730/Bicita/master/Diagramas/DiagramaClases.png)
 ![Class diagram](https://raw.githubusercontent.com/PUJCompMovM1730/Bicita/master/Diagramas/DiagramaClases.png)
+# [Canvas Business Model](https://github.com/PUJCompMovM1730/Bicita/blob/master/Presentaciones/CanvasInicialConRequerimientosExtra.pdf)
