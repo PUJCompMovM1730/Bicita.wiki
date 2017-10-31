@@ -3,3 +3,5 @@
 ## [Diagrams](https://github.com/PUJCompMovM1730/Bicita/wiki/Diagrams)
 
 ## [Group Members](https://github.com/PUJCompMovM1730/Bicita/wiki/Members)
+
+##[Own Component] ()
