@@ -1,1 +1,1 @@
-# [PDF Document](https://raw.githubusercontent.com/PUJCompMovM1730/Bicita/master/Componente%20Propio/Componente%20Propio%20Calorías%20%26%20Guardar%20Rastro.pdf)
+# [PDF Document](https://github.com/PUJCompMovM1730/Bicita/blob/master/Componente%20Propio/Componente%20Propio%20Calor%C3%ADas%20%26%20Guardar%20Rastro.pdf)
